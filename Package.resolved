@@ -52,7 +52,7 @@
       "location" : "https://github.com/swift-dsl/DSL",
       "state" : {
         "branch" : "master",
-        "revision" : "91da90947831df7b238c24866f411156b0068399"
+        "revision" : "3351052e2820fc24c50f3e3377b6c84556908370"
       }
     },
     {
@@ -79,7 +79,7 @@
       "location" : "https://github.com/swift-tooling/Executable.git",
       "state" : {
         "branch" : "master",
-        "revision" : "1245ad36b34a720047871d9a1d12376d8943ddb6"
+        "revision" : "0c75186ac284b4c27e0a7044e4345c558b2d4f54"
       }
     },
     {
