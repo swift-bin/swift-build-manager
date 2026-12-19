@@ -47,6 +47,15 @@
       }
     },
     {
+      "identity" : "distribution",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-dist/Distribution.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "9ea6377e815baf493e5ec6475b23eab0a8cb5542"
+      }
+    },
+    {
       "identity" : "dsl",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swift-dsl/DSL",
@@ -79,7 +88,7 @@
       "location" : "https://github.com/swift-tooling/Executable.git",
       "state" : {
         "branch" : "master",
-        "revision" : "728c378de28a36bc49d622764a230e8ee4d08b00"
+        "revision" : "c78d5c319a44dd6be7b7c8d2de5bd9b639d9e355"
       }
     },
     {
