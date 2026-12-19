@@ -52,7 +52,7 @@
       "location" : "https://github.com/swift-dist/Distribution.git",
       "state" : {
         "branch" : "master",
-        "revision" : "34f9496495ce34b664cd60be7d5715f314f030a6"
+        "revision" : "c2cfc0effb69b2b19ca9a6c63405d55422cb15b9"
       }
     },
     {
@@ -88,7 +88,7 @@
       "location" : "https://github.com/swift-tooling/Executable.git",
       "state" : {
         "branch" : "master",
-        "revision" : "a6e97e7db6185a170dff58184b83ee0c4220d987"
+        "revision" : "5ce93550a9884f2463d9110ce387606b2aca8078"
       }
     },
     {
