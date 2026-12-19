@@ -88,7 +88,7 @@
       "location" : "https://github.com/swift-tooling/Executable.git",
       "state" : {
         "branch" : "master",
-        "revision" : "c78d5c319a44dd6be7b7c8d2de5bd9b639d9e355"
+        "revision" : "2f9d0804098f912ef45cf89caae2df6f1b085ea4"
       }
     },
     {
@@ -151,7 +151,7 @@
       "location" : "https://github.com/swift-lco/IO.git",
       "state" : {
         "branch" : "master",
-        "revision" : "f4f50c9f097e0600a903ef0364c9d598a413edeb"
+        "revision" : "54961c7011a97145a881593a657600772fe35307"
       }
     },
     {
