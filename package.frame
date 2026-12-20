@@ -1,9 +1,9 @@
 import Executable;
 
-let package: Package = .{ 
-    .deploy = .{ 
-        .products = [
-            "sbm"
-        ] 
-    } 
+let package: Package = .{
+    .deploy = .{ .products = ["sbm"] },
+    .distribute = .{
+        .products = ["sbm"],
+        .summary = "Swift Build Manager: builds, tests, deploys and publishes Swift packages",
+    },
 };
