@@ -34,7 +34,7 @@
       "location" : "https://github.com/swift-lco/Clipboard",
       "state" : {
         "branch" : "master",
-        "revision" : "14708af3f0f8847ed288862404965ab236a77d24"
+        "revision" : "e0f24d43e142678f463f5a102a6f44726b549f34"
       }
     },
     {
@@ -142,7 +142,7 @@
       "location" : "https://github.com/swift-lco/Interfaces.git",
       "state" : {
         "branch" : "master",
-        "revision" : "6749472249f542d5cb85d0536f68282dfe5dc76a"
+        "revision" : "71ad5e801a291aab2d7a0a5aaf16d7ef31103241"
       }
     },
     {
