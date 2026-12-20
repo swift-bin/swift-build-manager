@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-lco/Arguments.git",
       "state" : {
         "branch" : "master",
-        "revision" : "78538b871eebacf3fe749f51f3ed5c52d2bdb81f"
+        "revision" : "c74171d8f35753a934be7872f6f55698fb0e28ab"
       }
     },
     {
@@ -88,7 +88,7 @@
       "location" : "https://github.com/swift-tooling/Executable.git",
       "state" : {
         "branch" : "master",
-        "revision" : "7492fe74fecd6c03060758f1477136f6d1834a08"
+        "revision" : "737cf34a0fc7033ed234951ec399ec63c418111f"
       }
     },
     {
